@@ -1,0 +1,6 @@
+Drop the official files here with these exact names (all optional — the site falls back to text if they are missing):
+
+  meesho-logo.svg   Meesho wordmark for the header (height ~26px). For a PNG, change the <img> src in index.html.
+  creator-club-logo.svg  Meesho Creator Club badge shown next to the wordmark (height ~24px).
+  mall-banner.jpg   Optional wide banner (about 1600x500) shown at the top of the Products page.
+  favicon.svg       Replace the placeholder bag icon if you have an official one.
