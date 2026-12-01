@@ -1,0 +1,5 @@
+# Netlify: no build step. The site is served from the repo root,
+# and the backend bridge lives in netlify/functions/sheet.mjs (served at /api/sheet).
+[build]
+  publish = "."
+  functions = "netlify/functions"

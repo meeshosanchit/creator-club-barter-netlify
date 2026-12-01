@@ -1,0 +1,6 @@
+{
+  "name": "meesho-mall-creator-collab",
+  "private": true,
+  "type": "module",
+  "description": "Barter collab portal for Meesho Creator Club creators. Static front end + one Netlify function that talks to a Google Sheet via Apps Script."
+}

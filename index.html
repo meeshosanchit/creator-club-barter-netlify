@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Meesho Creator Club Barter Collab</title>
+  <meta name="description" content="Meesho Creator Club barter collab: order from the barter list, post a reel, get your money back.">
+  <meta name="theme-color" content="#570A57">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/home" aria-label="Meesho Creator Club Barter Collab, home">
+      <img class="brand-logo" src="assets/meesho-logo.svg" alt="Meesho" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+      <span class="brand-word" hidden>meesho</span>
+      <img class="mall-logo" src="assets/creator-club-logo.svg" alt="Creator Club" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+      <span class="mall-pill" hidden>Creator Club</span>
+    </a>
+    <nav class="topnav" aria-label="Main">
+      <a href="#/home" data-nav="home">Home</a>
+      <a href="#/order" data-nav="order">Add order details</a>
+      <a href="#/content" data-nav="content">Add reel</a>
+      <a href="#/me" data-nav="me">My collabs</a>
+      <a href="#/guide" data-nav="guide">Guidelines</a>
+    </nav>
+    <div id="account" class="account"></div>
+  </header>
+
+  <p id="demo-banner" class="demo-banner" hidden>
+    Demo mode: sample data, nothing is saved. Connect the Google Sheet in Vercel to go live.
+  </p>
+
+  <main id="view" tabindex="-1"></main>
+
+  <nav class="tabbar" aria-label="Main">
+    <a href="#/home" data-nav="home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20h-5v-6H9v6H4z"/></svg>Home
+    </a>
+    <a href="#/order" data-nav="order">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3z"/><path d="M9 8h6M9 12h6"/></svg>Add order
+    </a>
+    <a href="#/content" data-nav="content">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="M10 9.2l5 2.8-5 2.8z"/></svg>Add reel
+    </a>
+    <a href="#/me" data-nav="me">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-8M12 20V5M19 20v-5"/></svg>My collabs
+    </a>
+    <a href="#/guide" data-nav="guide">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5v-15z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19"/><path d="M9 7h6"/></svg>Guidelines
+    </a>
+  </nav>
+
+  <dialog id="login" aria-labelledby="login-title">
+    <form id="login-form" class="login" novalidate>
+      <h2 id="login-title">Log in</h2>
+      <p>Use the mobile number registered with the Meesho creator team.</p>
+      <label class="field">
+        <span>Mobile number</span>
+        <span class="phone"><b>+91</b><input name="phone" type="tel" inputmode="numeric" maxlength="10" autocomplete="tel-national" required></span>
+      </label>
+      <label class="field">
+        <span>PIN <em>only if the team gave you one</em></span>
+        <input name="pin" type="password" inputmode="numeric" maxlength="8" autocomplete="off">
+      </label>
+      <p class="form-error" role="alert"></p>
+      <div class="dialog-actions">
+        <button type="button" class="btn btn-text" data-close>Cancel</button>
+        <button type="submit" class="btn btn-primary">Log in</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
